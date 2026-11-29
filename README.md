@@ -528,7 +528,7 @@ editions and mapping variations. See [CNS comparison](https://harjit.moe/cns-con
 |`IRR 5 G*DM4 C`|KS X 1001-1987 extended, main plane of Apple/Elex extension (HangulTalk), old Apple mappings|
 |`IRR 6 G*DM4 C`|KS X 1001-1987 extended, main plane of Apple/Elex extension (HangulTalk), Apple mappings|
 |`IRR 7 G*DM4 C`|KS X 1001-2002, updated mappings from Unihan database|
-|`IRR 8 G*DM4 C`|KS X 1001-2002, updated mappings from Unihan database, plus the changes implied by [the feedback to IRGN2298](https://www.unicode.org/irg/docs/n2298r-IICoreChanges.pdf#page=6)|
+|`IRR 8 G*DM4 C`|KS X 1001-2002, updated mappings from Unihan database, plus e.g. the changes implied by [the feedback to IRGN2298](https://www.unicode.org/irg/docs/n2298r-IICoreChanges.pdf#page=6)|
 |`IRR 9 G*DM4 C`|KS X 1001, HP version|
 |`IRR : G*DM4 C`|KS X 1001, Sun version|
 |`IRR ? G*DM4 D`|JIS X 0212:1990|

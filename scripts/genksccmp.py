@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- mode: python; coding: utf-8 -*-
-# By HarJIT in 2020, 2021, 2023, 2024.
+# By HarJIT in 2020, 2021, 2023, 2024, 2026.
 
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this
@@ -22,7 +22,7 @@ plane1 = (1, ("Old UTC<br>Ported", "IBM", "Macintosh", "MS/New UTC<br>Unicode 2.
           graphdata.gsets["ir149/1998"][2],
           graphdata.gsets["ir149/2002"][2],
           graphdata.gsets["ir149/unihan"][2],
-          graphdata.gsets["ir149/irgn2298feedback"][2],
+          graphdata.gsets["ir149/irgn2298feedback-etc"][2],
 ])
 
 plane2 = (2, ("KS X 1002<br>No symbols"), [

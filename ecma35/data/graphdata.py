@@ -534,7 +534,7 @@ g94nbytes = {tuple(b"@"): ("ir042/nec", ("ir042/ibm", "ir042/nec", "ir042/1990pi
                             "ir168/later-disunifications", "ir168/ms/euc",
                             "ir168/hp", "ir168/hp/ms", "ir168/sun", "ir168/sun/sjis"),
                            ("ir087", "ir168")),
-             tuple(b"C"): ("ir149/unihan", ("ir149/altutc", "ir149/1998", "ir149/2002", "ir149/mac", "ir149/ibm", "ir149/mac-unicode2_1", "ir149/mac-unicode3_2", "ir149/unihan", "ir149/irgn2298feedback", "ir149/hp", "ir149/sun"), ("ir149",)),
+             tuple(b"C"): ("ir149/unihan", ("ir149/altutc", "ir149/1998", "ir149/2002", "ir149/mac", "ir149/ibm", "ir149/mac-unicode2_1", "ir149/mac-unicode3_2", "ir149/unihan", "ir149/irgn2298feedback-etc", "ir149/hp", "ir149/sun"), ("ir149",)),
              tuple(b"D"): ("ir159",
                            ("ir159/va", "ir159/osf", "ir159/osfa", "ir159/osfm", "ir159/ibm",
                             "ir159/icueuc", "ir159/later-disunifications", "ir159/ms",
