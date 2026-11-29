@@ -118,6 +118,19 @@ def later_disunifications(pointer, ucs):
         return (0x2EC7B,)
     elif pointer == 4293 and ucs == (0x985E,): # U+985E[J]→U+29516; U+F9D0→U+985E[¬J]
         return (0x29516,)
+    # https://www.unicode.org/irg/entangled.html
+    elif pointer == 4249 and ucs == (0x9686,): # U+9686[J]→U+28E93; U+F9DC→U+9686[¬J]
+        return (0x28E93,)
+    elif pointer == 2644 and ucs == (0x81ED,): # U+81ED[J]→U+26900; U+FA5C→U+81ED[¬J]
+        return (0x26900,)
+    elif pointer == 4292 and ucs == (0x7714,): # U+7714[J]→U+25133
+        return (0x25133,)
+    elif pointer == 3187 and ucs == (0x7422,): # U+7422[J]→U+24968; U+FA4A→U+7422[¬J]
+        return (0x24968,)
+    elif pointer == 3367 and ucs == (0x69F1,): # U+69F1[J]→U+2ACDD
+        return (0x2ACDD,)
+    elif pointer == 3202 and ucs == (0x5DFD,): # U+5DFD[J]→U+22049
+        return (0x22049,)
     return map_to_zenkaku(pointer, ucs)
 
 # JIS C 6226:1978 / JIS X 0208:1978

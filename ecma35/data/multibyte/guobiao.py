@@ -356,6 +356,7 @@ with open(os.path.join(parsers.directory, "Custom/newgsource.txt"), "r") as _f:
         _a, _b = _line.strip().split()
         g_source_conversion[_a] = _b
 graphdata.gsets["gb13131"] = (94, 2, parsers.fuse([
+        ((None,) * 2894) + ((0x24A01,),), # not U+7468: https://www.unicode.org/irg/entangled.html
         parsers.read_unihan_planes("UCD/Unihan_OtherMappings.txt", "kGB3", kutenform=True, transformfirst=g_source_conversion),
         parsers.read_unihan_planes("UCD/Unihan_IRGSources.txt", "kIRG_GSource", "G3", transformfirst=g_source_conversion),
         (None,) * ((94 * 17) + 92) + ((0x4FB4, 0xF87F),),
@@ -396,6 +397,7 @@ graphdata.gsets["gb7589/gb13131-draft-homologue"] = (94, 2, (
     *gb7589[2][1493:]))
 
 graphdata.gsets["gb13132"] = (94, 2, parsers.fuse([
+        ((None,) * 1700) + ((0x20457,),), # not U+34A8: https://www.unicode.org/irg/entangled.html
         parsers.read_unihan_planes("UCD/Unihan_IRGSources.txt", "kIRG_GSource", "G5", transformfirst=g_source_conversion),
         parsers.read_unihan_planes("UCD/Unihan_OtherMappings.txt", "kGB5", kutenform=True, transformfirst=g_source_conversion),
         parsers.decode_main_plane_gl(

@@ -302,7 +302,12 @@ ksx1002_syllables = parsers.decode_main_plane_gl(
     "HangulSources.txt-1002")
 ksx1002_symbols = parsers.decode_main_plane_gl(parsers.parse_file_format("Custom/ksx1002_1_14.txt"), "ksx1002_1_14.txt")
 ksx1002_oldsyllables = parsers.decode_main_plane_gl(parsers.parse_file_format("Custom/ksx1002_37_54.txt"), "ksx1002_37_54.txt")
-graphdata.gsets["ksx1002"] = (94, 2, parsers.fuse([ksx1002_symbols, ksx1002_hanja, ksx1002_syllables, ksx1002_oldsyllables], "KSX1002.json"))
+graphdata.gsets["ksx1002"] = (94, 2, parsers.fuse([
+            ((None,) * 5544) + ((0x27144,),), # not U+8641: https://www.unicode.org/irg/entangled.html
+            ksx1002_symbols,
+            ksx1002_hanja,
+            ksx1002_syllables,
+            ksx1002_oldsyllables], "KSX1002.json"))
 
 # KS X 1027. Part 1 (horizontal extensions) is more or less complete as expected of a set of
 #   horizontal extensions, while part 2 (vertical extensions) has a lot of holes (although these
@@ -310,6 +315,7 @@ graphdata.gsets["ksx1002"] = (94, 2, parsers.fuse([ksx1002_symbols, ksx1002_hanj
 #   Other parts are not ECMA-35 structured.
 ksx1027_1_unihan = parsers.read_unihan_planes("UCD/Unihan_IRGSources.txt", "kIRG_KSource", "K2")
 ksx1027_1 = parsers.fuse([
+            ((None,) * 3597) + ((0x2486F,),), # not U+7361: https://www.unicode.org/irg/entangled.html
             # K2-6557 Unihan source reference removed from U+8FD6 in Unicode 3.1.1 per request
             #   in IRGN0405. KS X 1027-1:2011 and KS X 1027-1:2021 both skip it.
             # As highlighted in IRGN0400, a K-source glyph was never provided for U+8FD6.
