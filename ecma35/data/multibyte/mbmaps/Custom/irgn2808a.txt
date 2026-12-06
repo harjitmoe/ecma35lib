@@ -1,6 +1,7 @@
 # Table for the 94×94 character set shown in Appendix A of IRGN2808. The private-use area character
 #   U+F87F is appended in cases where the Unicode mapping shown is approximate.
 # See: https://www.unicode.org/irg/docs/n2808-GSourceChanges.pdf
+# Also see: https://www.unicode.org/irg/docs/n3011-G7Prefix.pdf
 
 0x3021	U+4F15
 0x3022	U+7AA3
@@ -2119,11 +2120,11 @@
 0x464F	U+3D72
 0x4650	U+2B705
 0x4651	U+692E
-#0x4652 (unused)
-#0x4653 (unused)
+0x4652	U+5967+F87F
+0x4653	U+5E73+F87F
 0x4654	U+3B2B
 0x4655	U+67A5
-#0x4656 (unused)
+0x4656	U+6B62+F87F
 0x4657	U+309C6
 0x4658	U+2CDA8
 0x4659	U+5B3F
@@ -2156,7 +2157,7 @@
 0x4674	U+30FE7
 #0x4675 ⿰石安
 0x4676	U+23E2B
-#0x4677 (unused)
+0x4677	U+5C3A+F87F
 0x4678	U+206FC
 #0x4679 ⿱朔王
 #0x467A ⿱艹革
