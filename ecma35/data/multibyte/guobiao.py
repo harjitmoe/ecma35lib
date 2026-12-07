@@ -451,7 +451,7 @@ graphdata.gsets["gb16500"] = (94, 2, parsers.fuse([
 # The set known as G7 or (formerly) GB7 in Unihan, despite not being the Seventh Supplementary Set
 #   (which is GB 16500, Unihan's GE). Its characters are Simplified Chinese in all three rows.
 # The first row was one of the original sources from the very beginning: WG2N667 lists nine Chinese
-#   sources to be consolidated, being GBs 2312, 12545, 7589, 13131 (not yet so called), 7590,
+#   sources to be consolidated, being GBs 2312, 12345, 7589, 13131 (not yet so called), 7590,
 #   13132 (likewise) and 8565, "A few additional Han characters (< 100) for Modern Chinese", and
 #   CNS 11643. It has likewise been in the Unihan data since its first manifestation (CJKXREF),
 #   which calls it "General Purpose Han Characters for Modern Chinese", and assigns it the number
